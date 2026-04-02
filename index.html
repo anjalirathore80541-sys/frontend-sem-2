@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Weather Tracker</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Background Canvas -->
+  <canvas id="weatherCanvas"></canvas>
+  <div id="lightningOverlay"></div>
+
+  <!-- HEADER -->
+  <header>
+    <h1> Weather Tracker</h1>
+    <div id="headerIconPill"></div>
+  </header>
+
+  <!-- SEARCH BOX -->
+  <div class="search-box">
+    <input type="text" id="cityInput" placeholder="Enter city name...">
+    <button id="inputClearBtn"></button>
+    <button id="searchBtn">Search</button>
+
+    <!-- autocomplete dropdown -->
+    <div id="autocompleteDrop"></div>
+  </div>
+
+  <!-- INLINE MESSAGE -->
+  <div id="inlineMsg" class="inline-msg"></div>
+
+  <!-- HISTORY -->
+  <div id="historyWrap">
+    <h3>Search History</h3>
+    <div id="noHistory">No history</div>
+    <button id="clearHistBtn">Clear History</button>
+  </div>
+
+  <!-- EMPTY STATE -->
+  <div id="emptyState">
+    <p>Search for a city to see weather information</p>
+  </div>
+
+  <!-- ERROR -->
+  <div id="weatherErr"></div>
+
+  <!-- SKELETON LOADER -->
+  <div id="skeletonRows" class="skeleton"></div>
+
+  <!-- WEATHER BANNER -->
+  <div id="weatherBanner">
+    <h2 id="bannerTemp">--°C</h2>
+    <p id="bannerCondition">---</p>
+    <p id="bannerLocation">---</p>
+  </div>
+
+  <!-- WEATHER DETAILS -->
+  <div id="weatherRows">
+    <p><b>City:</b> <span id="wCity"></span></p>
+    <p><b>Temperature:</b> <span id="wTemp"></span></p>
+    <p><b>Condition:</b> <span id="wWeather"></span></p>
+    <p><b>Humidity:</b> <span id="wHumidity"></span></p>
+    <div id="humidityFill" style="height:5px;background:blue;width:0%"></div>
+    <p><b>Wind:</b> <span id="wWind"></span></p>
+    <p><b>Feels Like:</b> <span id="wFeels"></span></p>
+    <p><b>Visibility:</b> <span id="wVis"></span></p>
+  </div>
+
+  <!-- LOCATION BADGE -->
+  <div id="locBadge"></div>
+
+  <!-- CONSOLE -->
+  <div id="consoleBody"></div>
+  <button id="clearConsoleBtn">Clear Console</button>
+
+  <!-- JS FILE -->
+  <script src="script.js"></script>
+
+</body>
+</html>
